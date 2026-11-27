@@ -5,6 +5,12 @@
 
 > 注意：本專案僅為遊戲/表演用道具，不含任何真實爆炸物。請勿放置於公共場所，也請避免外型被誤認為真實危險物品。
 
+## 演示影片
+
+[![DIY Arduino Bomb Prop for Games — Defuse It or BOOM!](https://img.youtube.com/vi/COiXi2ehVNQ/hqdefault.jpg)](https://www.youtube.com/watch?v=COiXi2ehVNQ)
+
+> 點擊上方圖片即可在 YouTube 觀看本專案的實際操作演示！
+
 ## 功能特色
 
 - 輸入啟動密碼後開始倒數，預設倒數 40 秒，可自行設定 1–999 秒

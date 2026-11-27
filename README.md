@@ -5,6 +5,12 @@ A countdown bomb prop built using an Arduino (ATmega8A / Arduino-compatible boar
 
 > **Note:** This project is intended for gaming and theatrical purposes only. It does not contain any real explosives. Do not place it in public areas, and avoid designing or using the prop in a way that could cause it to be mistaken for a real dangerous device.
 
+## Demo Video
+
+[![DIY Arduino Bomb Prop for Games — Defuse It or BOOM!](https://img.youtube.com/vi/COiXi2ehVNQ/hqdefault.jpg)](https://www.youtube.com/watch?v=COiXi2ehVNQ)
+
+> Click the image above to watch the project demonstration on YouTube!
+
 ## Features
 
 - Enter the activation password to start the countdown. Default countdown: 40 seconds; configurable from 1–999 seconds.
